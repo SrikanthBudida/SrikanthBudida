@@ -87,10 +87,9 @@ I manage and secure Windows and macOS fleets with Microsoft Intune, run security
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SrikanthBudida&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SrikanthBudida&show_icons=true&hide_border=true&theme=github_dark" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SrikanthBudida&layout=compact&hide_border=true&theme=github_dark" alt="Top languages" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SrikanthBudida&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" />
 
 </div>
 
